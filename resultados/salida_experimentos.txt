@@ -1,0 +1,57 @@
+
+=== E1: Dijkstra con heap vs con arreglo ===
+tipo        V        E      heap ms   arreglo ms   arr/heap
+ralo      500     1500        0.488        3.120       6.39
+ralo     1000     3000        0.995       11.967      12.03
+ralo     2000     6000        2.273       49.190      21.64
+ralo     4000    12000        5.202      214.385      41.21
+ralo     8000    24000       28.141     1539.963      54.72
+denso     100     2475        0.728        1.003       1.38
+denso     200     9950        3.070        4.677       1.52
+denso     400    39900       15.795       26.586       1.68
+denso     800   159800       68.294       75.708       1.11
+
+=== E2: tiempo de los algoritmos de ruta segun k ===
+  k    greedy ms held-karp ms fuerza bruta ms   greedy m   optimo m
+  4       0.0024        0.021          0.025      26163      26163
+  5       0.0031        0.049          0.092      35823      34691
+  6       0.0036        0.126          0.745      46484      46484
+  7       0.0048        0.333          3.855      37416      35900
+  8       0.0171        0.823         38.645      37169      37169
+  9       0.0081        2.222        347.012      48382      45760
+ 10       0.0072        5.690       4308.678      78068      72478
+ 11       0.0086       13.029              -      71015      67146
+ 12       0.0106       29.115              -      46109      45481
+ 13       0.0195       67.957              -      65065      56444
+ 14       0.0122      165.313              -      46255      43598
+ 15       0.0139      397.431              -      63176      60870
+ 16       0.0178      850.315              -      62711      54323
+
+=== E3: calidad del vecino mas cercano (40 instancias por k) ===
+  k  gap medio    gap max gap mediana % optimo exacto
+  5      2.37%     15.93%      0.00%          55.0%
+  8      6.26%     36.61%      4.06%          20.0%
+ 10      6.04%     21.83%      5.38%          20.0%
+ 12      6.27%     20.89%      4.90%          10.0%
+ 14      7.52%     29.89%      5.08%          10.0%
+
+=== E4: vecino mas cercano con k grande (ciudad de 1000 vertices) ===
+    k    matriz D (ms) seleccion NN (ms)
+   25            17.21            0.032
+   50            33.46            0.118
+  100            67.51            0.406
+  200           142.73            1.577
+  400           288.64            7.754
+  800           588.55           32.246
+
+=== Pendientes log-log (exponente p en t ~ n^p) ===
+E1 Dijkstra heap (ralo) en V                                   1.41
+E1 Dijkstra arreglo (ralo) en V                                2.21
+E1 Dijkstra heap (denso) en V                                  2.2
+E1 Dijkstra arreglo (denso) en V                               2.12
+E2 Held-Karp razon t(k+1)/t(k), k>=8 (teoria ~2.1-2.4)         2.39
+E2 Fuerza bruta razon t(k+1)/t(k) (teoria ~k+1)                9.15
+E4 matriz D en k (teoria 1)                                    1.03
+E4 seleccion NN en k (teoria 2)                                2.04
+
+Listo: CSV y graficas en C:\Users\USER\Documents\ADA-CURSO\ExamenFinal\RutaAQP\resultados

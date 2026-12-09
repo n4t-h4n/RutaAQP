@@ -1,7 +1,7 @@
 """
-RutaAQP - Avance 2
+RutaAQP - Examen final
 Modulo grafo: grafo ponderado no dirigido (lista de adyacencia) y algoritmos
-BFS y Dijkstra.
+BFS, Dijkstra con cola de prioridad y Dijkstra con arreglo (variante O(V^2)).
 """
 import heapq
 from collections import deque
@@ -30,6 +30,10 @@ class Grafo:
 
     def vertices(self):
         return list(self.ady)
+
+    def num_aristas(self):
+        # cada arista se guarda dos veces (u->v y v->u)
+        return sum(len(vs) for vs in self.ady.values()) // 2
 
 
 def bfs_alcanzables(grafo, origen):
@@ -66,6 +70,29 @@ def dijkstra(grafo, origen):
                 dist[v] = nd
                 prev[v] = u
                 heapq.heappush(heap, (nd, v))
+    return dist, prev
+
+
+def dijkstra_arreglo(grafo, origen):
+    """Dijkstra SIN cola de prioridad: en cada paso busca el vertice no
+    visitado de menor distancia recorriendo todos (busqueda lineal).
+    Misma salida que dijkstra(). Complejidad O(V^2 + E): no depende de E para
+    elegir el minimo, por eso compite bien en grafos densos."""
+    dist = {v: INF for v in grafo.ady}
+    prev = {v: None for v in grafo.ady}
+    dist[origen] = 0
+    pendientes = set(grafo.ady)       # vertices aun no cerrados
+    while pendientes:
+        # eleccion voraz por busqueda lineal: O(V) en cada una de las V vueltas
+        u = min(pendientes, key=dist.__getitem__)
+        if dist[u] == INF:            # el resto no es alcanzable
+            break
+        pendientes.remove(u)
+        for v, w in grafo.ady[u]:
+            nd = dist[u] + w
+            if nd < dist[v]:
+                dist[v] = nd
+                prev[v] = u
     return dist, prev
 
 

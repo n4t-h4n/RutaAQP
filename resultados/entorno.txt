@@ -1,0 +1,4 @@
+Python 3.14.3
+Sistema: Windows 11
+Procesador: Intel64 Family 6 Model 154 Stepping 3, GenuineIntel
+Modo: completo

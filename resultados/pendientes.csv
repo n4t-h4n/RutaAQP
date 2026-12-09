@@ -1,0 +1,9 @@
+medida,valor
+E1 Dijkstra heap (ralo) en V,1.41
+E1 Dijkstra arreglo (ralo) en V,2.21
+E1 Dijkstra heap (denso) en V,2.2
+E1 Dijkstra arreglo (denso) en V,2.12
+"E2 Held-Karp razon t(k+1)/t(k), k>=8 (teoria ~2.1-2.4)",2.39
+E2 Fuerza bruta razon t(k+1)/t(k) (teoria ~k+1),9.15
+E4 matriz D en k (teoria 1),1.03
+E4 seleccion NN en k (teoria 2),2.04

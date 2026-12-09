@@ -1,0 +1,105 @@
+{
+  "descripcion": "Mapa de prueba (referencial) de zonas de Arequipa; distancias en metros, no son mediciones reales.",
+  "nombres": {
+    "AL": "Almacen Cercado",
+    "PA": "Plaza de Armas",
+    "UM": "Umacollo",
+    "YA": "Yanahuara",
+    "CA": "Cayma",
+    "SA": "Selva Alegre",
+    "MI": "Miraflores",
+    "MM": "Mariano Melgar",
+    "PC": "Paucarpata",
+    "BU": "Bustamante",
+    "ZZ": "Zona sin conexion"
+  },
+  "almacen": "AL",
+  "entregas": [
+    "PA",
+    "UM",
+    "YA",
+    "CA",
+    "SA",
+    "MI",
+    "MM",
+    "PC",
+    "BU"
+  ],
+  "calles": [
+    [
+      "AL",
+      "PA",
+      400
+    ],
+    [
+      "AL",
+      "UM",
+      900
+    ],
+    [
+      "PA",
+      "YA",
+      1500
+    ],
+    [
+      "PA",
+      "SA",
+      1100
+    ],
+    [
+      "PA",
+      "MI",
+      2400
+    ],
+    [
+      "PA",
+      "UM",
+      1300
+    ],
+    [
+      "UM",
+      "YA",
+      800
+    ],
+    [
+      "YA",
+      "CA",
+      1800
+    ],
+    [
+      "UM",
+      "BU",
+      1700
+    ],
+    [
+      "SA",
+      "MI",
+      1200
+    ],
+    [
+      "SA",
+      "MM",
+      2800
+    ],
+    [
+      "MI",
+      "MM",
+      1300
+    ],
+    [
+      "MI",
+      "PC",
+      2000
+    ],
+    [
+      "BU",
+      "PC",
+      2800
+    ],
+    [
+      "MM",
+      "PC",
+      1600
+    ]
+  ]
+}

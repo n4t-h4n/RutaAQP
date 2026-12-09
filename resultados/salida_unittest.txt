@@ -1,0 +1,27 @@
+test_5_bfs_detecta_zona_aislada (test_rutaaqp.PruebasBFSyRuta.test_5_bfs_detecta_zona_aislada) ... ok
+test_6_ruta_vecino_mas_cercano (test_rutaaqp.PruebasBFSyRuta.test_6_ruta_vecino_mas_cercano) ... ok
+test_1_grafo_clasico (test_rutaaqp.PruebasDijkstra.test_1_grafo_clasico)
+Grafo de 6 vertices; resultado calculado a mano. ... ok
+test_2_mapa_arequipa (test_rutaaqp.PruebasDijkstra.test_2_mapa_arequipa)
+Mapa de prueba de 10 zonas; el camino mas corto NO es la calle directa. ... ok
+test_3_vertice_no_alcanzable (test_rutaaqp.PruebasDijkstra.test_3_vertice_no_alcanzable) ... ok
+test_4_peso_negativo_rechazado (test_rutaaqp.PruebasDijkstra.test_4_peso_negativo_rechazado) ... ok
+test_10_entrega_inalcanzable_y_repetida (test_rutaaqp.PruebasExamenFinal.test_10_entrega_inalcanzable_y_repetida) ... ok
+test_11_caso_adverso_vecino_mas_cercano (test_rutaaqp.PruebasExamenFinal.test_11_caso_adverso_vecino_mas_cercano)
+NN da 36 m, el optimo es 30 m (calculado a mano: 2 * (11 + 4)). ... ok
+test_12_held_karp_igual_a_fuerza_bruta (test_rutaaqp.PruebasExamenFinal.test_12_held_karp_igual_a_fuerza_bruta)
+Validacion cruzada en 40 instancias aleatorias (k = 1..8). ... ok
+test_13_costo_del_orden_devuelto_es_consistente (test_rutaaqp.PruebasExamenFinal.test_13_costo_del_orden_devuelto_es_consistente)
+El orden que devuelve cada algoritmo, evaluado de nuevo, da el costo ... ok
+test_14_casos_borde_sin_entregas_y_una_entrega (test_rutaaqp.PruebasExamenFinal.test_14_casos_borde_sin_entregas_y_una_entrega) ... ok
+test_15_camino_completo_empieza_y_termina_en_almacen (test_rutaaqp.PruebasExamenFinal.test_15_camino_completo_empieza_y_termina_en_almacen) ... ok
+test_16_cargar_json_arequipa (test_rutaaqp.PruebasExamenFinal.test_16_cargar_json_arequipa) ... ok
+test_17_generadores_son_reproducibles_y_conexos (test_rutaaqp.PruebasExamenFinal.test_17_generadores_son_reproducibles_y_conexos) ... ok
+test_7_dijkstra_arreglo_igual_que_heap (test_rutaaqp.PruebasExamenFinal.test_7_dijkstra_arreglo_igual_que_heap) ... ok
+test_8_dijkstra_arreglo_grafo_clasico_y_aislado (test_rutaaqp.PruebasExamenFinal.test_8_dijkstra_arreglo_grafo_clasico_y_aislado) ... ok
+test_9_matriz_simetrica_y_diagonal_cero (test_rutaaqp.PruebasExamenFinal.test_9_matriz_simetrica_y_diagonal_cero) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 0.372s
+
+OK
